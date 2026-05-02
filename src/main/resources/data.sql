@@ -1,0 +1,21 @@
+INSERT INTO student (name, email) VALUES ('Alice Smith', 'alice@example.com');
+INSERT INTO student (name, email) VALUES ('Bob Jones', 'bob@example.com');
+INSERT INTO student (name, email) VALUES ('Charlie Brown', 'charlie@example.com');
+INSERT INTO student (name, email) VALUES ('Diana Prince', 'diana@example.com');
+INSERT INTO student (name, email) VALUES ('Evan Wright', 'evan@example.com');
+INSERT INTO student (name, email) VALUES ('Fiona Gallagher', 'fiona@example.com');
+INSERT INTO student (name, email) VALUES ('George Miller', 'george@example.com');
+INSERT INTO student (name, email) VALUES ('Hannah Abbott', 'hannah@example.com');
+INSERT INTO student (name, email) VALUES ('Ian Malcolm', 'ian@example.com');
+INSERT INTO student (name, email) VALUES ('Jane Doe', 'jane@example.com');
+
+INSERT INTO course (title, description, category, student_id) VALUES ('Math 101', 'Intro to Math', 'Mathematics', 1);
+INSERT INTO course (title, description, category, student_id) VALUES ('History 101', 'World History', 'History', 2);
+INSERT INTO course (title, description, category, student_id) VALUES ('Physics 101', 'Basic Physics', 'Science', 3);
+INSERT INTO course (title, description, category, student_id) VALUES ('Chemistry 101', 'Basic Chem', 'Science', 4);
+INSERT INTO course (title, description, category, student_id) VALUES ('Calculus I', 'Advanced Math', 'Mathematics', 5);
+INSERT INTO course (title, description, category, student_id) VALUES ('Art 101', 'Intro to Art', 'Arts', 6);
+INSERT INTO course (title, description, category, student_id) VALUES ('Music 101', 'Intro to Music', 'Arts', 7);
+INSERT INTO course (title, description, category, student_id) VALUES ('CS 101', 'Intro to CS', 'Computer Science', 8);
+INSERT INTO course (title, description, category, student_id) VALUES ('Data Structures', 'CS Algorithms', 'Computer Science', 9);
+INSERT INTO course (title, description, category, student_id) VALUES ('PE 101', 'Physical Education', 'Health', 10);
